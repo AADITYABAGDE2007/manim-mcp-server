@@ -39,7 +39,7 @@ pip install mcp
 ### Clone the Repository
 
 ```sh
-git clone https://github.com/abhiemj/manim-mcp-server.git
+git clone https://github.com/AADITYABAGDE2007/manim-mcp-server.git
 cd manim-mcp-server
 ```
 
@@ -56,7 +56,7 @@ To integrate the Manim MCP server with Claude, add the following to your `claude
         "/absolute/path/to/manim-mcp-server/src/manim_server.py"
       ],
       "env": {
-        "MANIM_EXECUTABLE": "/Users/[Your_username]/anaconda3/envs/manim2/Scripts/manim.exe"
+        "MANIM_EXECUTABLE": "manim"
       }
     }
   }
